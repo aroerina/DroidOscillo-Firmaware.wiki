@@ -1,4 +1,5 @@
-![droidoscillo photo](https://github.com/aroerina/DroidOscillo-Photos/blob/master/DroidOscillo_photo.JPG)Welcome to the DroidOscillo wiki!
+![droidoscillo photo](https://github.com/aroerina/DroidOscillo-Photos/blob/master/DroidOscillo_photo.JPG)DroidOscillo wikiへようこそ！
+This is Japanese page.[English page is here.](https://github.com/aroerina/DroidOscillo-Android_host/wiki)
 
 ##About
 ![DroidOscillo with smartphone](https://github.com/aroerina/DroidOscillo-Photos/blob/master/DSC03146.jpg)
