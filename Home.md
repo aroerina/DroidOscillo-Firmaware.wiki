@@ -2,7 +2,7 @@
 
 ##About
 ![DroidOscillo with smartphone](https://github.com/aroerina/DroidOscillo-Photos/blob/master/DSC03146.jpg)
-Androidスマートフォン、タブレットに対応したUSBオシロスコープです。専用アプリによるタッチ操作で直感的に操作ができます。小型ながら80Msps 最大帯域16MHzと必要十分な性能があります。机の引き出しの中に一台入れておけばすぐ信号を観察できるので便利です。
+DroidOscilloはAndroidスマートフォン、タブレットに対応したUSBオシロスコープです。専用アプリによるタッチ操作で直感的に操作ができます。小型ながら80Msps 最大帯域16MHzと必要十分な性能があります。机の引き出しの中に一台入れておけばすぐ信号を観察できるので便利です。
 
 ## Androidホストアプリケーション
 ![qr code](https://github.com/aroerina/DroidOscillo-Photos/blob/master/host_app_qr_code.png)  
