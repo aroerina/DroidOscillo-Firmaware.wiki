@@ -1,4 +1,4 @@
-[droidoscillo photo](https://github.com/aroerina/DroidOscillo-Photos/blob/master/DroidOscillo_photo.JPG)Welcome to the DroidOscillo wiki!
+![droidoscillo photo](https://github.com/aroerina/DroidOscillo-Photos/blob/master/DroidOscillo_photo.JPG)Welcome to the DroidOscillo wiki!
 
 ##About
 ![DroidOscillo with smartphone](https://github.com/aroerina/DroidOscillo-Photos/blob/master/DSC03146.jpg)
@@ -6,7 +6,7 @@ Androidスマートフォン、タブレットに対応したUSBオシロスコ�
 
 ## Androidホストアプリケーション
 ![qr code](https://github.com/aroerina/DroidOscillo-Photos/blob/master/host_app_qr_code.png)  
-[PlayStore](https://play.google.com/store/apps/details?id=jp.limepulse.USBOscilloscopeHost)
+[PlayStoreページ](https://play.google.com/store/apps/details?id=jp.limepulse.USBOscilloscopeHost)
 
 ## スペック
 入力インピーダンス：1MΩ || 15pF
@@ -29,7 +29,7 @@ Androidスマートフォン、タブレットに対応したUSBオシロスコ�
 重さ：45g
 
 ## 関連リポジトリ
-[Schematic(.pdf file)](https://github.com/aroerina/DroidOscillo-Photos/blob/master/Schematic.pdf)  
-[Firmware (LPCXpresso)](https://github.com/aroerina/DroidOscillo-Firmaware)  
-[Android host application (Eclipse + Android SDK)](https://github.com/aroerina/DroidOscillo-Android_host)  
-[Board data (KiCAD)](https://github.com/aroerina/DoroidOscillo-Board)
+[回路図(PDFファイル)](https://github.com/aroerina/DroidOscillo-Photos/blob/master/Schematic.pdf)  
+[ファームウェア (LPCXpresso)](https://github.com/aroerina/DroidOscillo-Firmaware)  
+[Androidホストアプリケーション (Eclipse + Android SDK)](https://github.com/aroerina/DroidOscillo-Android_host)  
+[基板データ (KiCAD)](https://github.com/aroerina/DoroidOscillo-Board)
