@@ -1,31 +1,34 @@
-Welcome to the DroidOscillo-Firmaware wiki!![droidoscillo photo](https://github.com/aroerina/DroidOscillo-Photos/blob/master/DroidOscillo_photo.JPG)Welcome to the DroidOscillo wiki!
+[droidoscillo photo](https://github.com/aroerina/DroidOscillo-Photos/blob/master/DroidOscillo_photo.JPG)Welcome to the DroidOscillo wiki!
 
 ##About
-DroidOscillo is an open source USB oscilloscope for Android smartphones and tablets. It can be operated intuitively by touch operation with a special application. Although it is compact, it has 80 Msps maximum bandwidth 16 MHz and has the necessary and sufficient performance. It is convenient because you can observe the signal as soon as one is put in your desk drawer.
 ![DroidOscillo with smartphone](https://github.com/aroerina/DroidOscillo-Photos/blob/master/DSC03146.jpg)
+Androidスマートフォン、タブレットに対応したUSBオシロスコープです。専用アプリによるタッチ操作で直感的に操作ができます。小型ながら80Msps 最大帯域16MHzと必要十分な性能があります。机の引き出しの中に一台入れておけばすぐ信号を観察できるので便利です。
 
-## Android host application
+## Androidホストアプリケーション
 ![qr code](https://github.com/aroerina/DroidOscillo-Photos/blob/master/host_app_qr_code.png)  
-[PlayStore page](https://play.google.com/store/apps/details?id=jp.limepulse.USBOscilloscopeHost)
+[PlayStore](https://play.google.com/store/apps/details?id=jp.limepulse.USBOscilloscopeHost)
 
-## Specs
-Input impedance:1M Ohm || 15pF  
-Bandwidth:(It depends on the input range)  
-5V,200mV/div - 16MHz  
-2V,100mV/div - 10MHz  
-1V,50mV/div - 6MHz  
-500mV,20mV,10mV,5mV/div - 5MHz  
-Maximum sampling rate: 80Msps  
-Maximum input range: 40Vpp(at 1x probe)  
-Vertical error(max):+-5%  
-Vertical resolution:5V/div ~ 5mV/div  
-Horizontal resolution:1sec/div ~ 25nsec/div  
-Trigger mode: Up and down trigger  
-Maximum power consume:1.4W (280mA)  
-USB Version:2.0  
-Size:width 90mm(3.5in) height 44mm(1.7in) thickness 23mm(0.9in) weight 45g(1.58oz)
+## スペック
+入力インピーダンス：1MΩ || 15pF
+帯域幅：(入力レンジによって異なります)
+5V,200mV/div - 16MHz
+2V,100mV/div - 10MHz
+1V,50mV/div - 6MHz
+500mV,20mV,10mV,5mV/div - 5MHz
+最大サンプリング周波数：80Mサンプル/秒
+サンプリングビット数：12bit
+最大入力電圧：±40V (10倍プローブ時 ±400V)
+垂直誤差(最大)：±５%
+垂直解像度：5V/div ~ 5mV/div
+水平解像度：1秒/div ~ 25n秒/div
+トリガ方式：アップトリガ、ダウントリガ
+最大消費電力：1.4W 280mA
+対応USBバージョン：2.0
+ファームウェア自動更新対応
+サイズ：横幅90mm 縦44mm 高さ23mm
+重さ：45g
 
-## Repositories
+## 関連リポジトリ
 [Schematic(.pdf file)](https://github.com/aroerina/DroidOscillo-Photos/blob/master/Schematic.pdf)  
 [Firmware (LPCXpresso)](https://github.com/aroerina/DroidOscillo-Firmaware)  
 [Android host application (Eclipse + Android SDK)](https://github.com/aroerina/DroidOscillo-Android_host)  
